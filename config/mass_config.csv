@@ -1,0 +1,74 @@
+seq_id,series_type,preparation_workflow,medium,thickness_um,specimen_geometry
+M01,conditioning_trajectory,blister,Ethanol,150,disc_45mm_diam
+M02,conditioning_trajectory,blister,Ethanol,100,disc_45mm_diam
+M03,conditioning_trajectory,blister,Ethanol,50,disc_45mm_diam
+M04,conditioning_trajectory,blister,Ethanol,25,disc_45mm_diam
+M05,conditioning_trajectory,blister,Ethanol,150,disc_45mm_diam
+M06,conditioning_trajectory,blister,Ethanol,100,disc_45mm_diam
+M07,conditioning_trajectory,blister,Ethanol,50,disc_45mm_diam
+M08,conditioning_trajectory,blister,Ethanol,25,disc_45mm_diam
+M09,conditioning_trajectory,blister,Ethanol,150,disc_45mm_diam
+M10,conditioning_trajectory,blister,Ethanol,100,disc_45mm_diam
+M11,conditioning_trajectory,blister,Ethanol,50,disc_45mm_diam
+M12,conditioning_trajectory,blister,Ethanol,25,disc_45mm_diam
+M13,conditioning_trajectory,blister,Ethanol,100,disc_45mm_diam
+M14,conditioning_trajectory,blister,Ethanol,25,disc_45mm_diam
+M15,conditioning_trajectory,blister,IPA,150,disc_45mm_diam
+M16,conditioning_trajectory,blister,IPA,100,disc_45mm_diam
+M17,conditioning_trajectory,blister,IPA,50,disc_45mm_diam
+M18,conditioning_trajectory,blister,IPA,25,disc_45mm_diam
+M19,conditioning_trajectory,blister,IPA,150,disc_45mm_diam
+M20,conditioning_trajectory,blister,IPA,100,disc_45mm_diam
+M21,conditioning_trajectory,blister,IPA,50,disc_45mm_diam
+M22,conditioning_trajectory,blister,IPA,25,disc_45mm_diam
+M23,conditioning_trajectory,blister,IPA,150,disc_45mm_diam
+M24,conditioning_trajectory,blister,IPA,100,disc_45mm_diam
+M25,conditioning_trajectory,blister,IPA,50,disc_45mm_diam
+M26,conditioning_trajectory,blister,IPA,25,disc_45mm_diam
+M27,conditioning_trajectory,blister,IPA,100,disc_45mm_diam
+M28,conditioning_trajectory,blister,Water,150,disc_45mm_diam
+M29,conditioning_trajectory,blister,Water,100,disc_45mm_diam
+M30,conditioning_trajectory,blister,Water,100,disc_45mm_diam
+M31,conditioning_trajectory,blister,Water,50,disc_45mm_diam
+M32,conditioning_trajectory,blister,Water,25,disc_45mm_diam
+M33,conditioning_trajectory,blister,Water,150,disc_45mm_diam
+M34,conditioning_trajectory,blister,Water,100,disc_45mm_diam
+M35,conditioning_trajectory,blister,Water,50,disc_45mm_diam
+M36,conditioning_trajectory,blister,Water,25,disc_45mm_diam
+M37,conditioning_trajectory,blister,Water,150,disc_45mm_diam
+M38,conditioning_trajectory,blister,Water,100,disc_45mm_diam
+M39,conditioning_trajectory,blister,Water,50,disc_45mm_diam
+M40,conditioning_trajectory,blister,Water,25,disc_45mm_diam
+M41,conditioning_trajectory,blister,Water,100,disc_45mm_diam
+M42,conditioning_trajectory,blister,Water,150,disc_45mm_diam
+M43,conditioning_trajectory,blister,Water,100,disc_45mm_diam
+M44,conditioning_trajectory,blister,Water,25,disc_45mm_diam
+M45,conditioning_trajectory,blister,Glycerol,150,disc_45mm_diam
+M46,conditioning_trajectory,blister,Glycerol,100,disc_45mm_diam
+M47,conditioning_trajectory,blister,Glycerol,50,disc_45mm_diam
+M48,conditioning_trajectory,blister,Glycerol,150,disc_45mm_diam
+M49,conditioning_trajectory,blister,Glycerol,25,disc_45mm_diam
+M50,conditioning_trajectory,blister,Glycerol,150,disc_45mm_diam
+M51,conditioning_trajectory,blister,Glycerol,100,disc_45mm_diam
+M52,conditioning_trajectory,peeling,Ethanol,150,strip_20x100mm
+M53,conditioning_trajectory,peeling,Ethanol,100,strip_20x100mm
+M54,conditioning_trajectory,peeling,Ethanol,50,strip_20x100mm
+M55,conditioning_trajectory,peeling,Ethanol,25,strip_20x100mm
+M56,conditioning_trajectory,peeling,IPA,150,strip_20x100mm
+M57,conditioning_trajectory,peeling,IPA,100,strip_20x100mm
+M58,conditioning_trajectory,peeling,IPA,50,strip_20x100mm
+M59,conditioning_trajectory,peeling,IPA,25,strip_20x100mm
+M60,conditioning_trajectory,peeling,Water,150,strip_20x100mm
+M61,conditioning_trajectory,peeling,Water,100,strip_20x100mm
+M62,conditioning_trajectory,peeling,Water,50,strip_20x100mm
+M63,conditioning_trajectory,peeling,Water,25,strip_20x100mm
+M64,conditioning_trajectory,peeling,Glycerol,150,strip_20x100mm
+M65,conditioning_trajectory,peeling,Glycerol,100,strip_20x100mm
+M66,conditioning_trajectory,peeling,Glycerol,50,strip_20x100mm
+M67,conditioning_trajectory,peeling,Glycerol,25,strip_20x100mm
+S01,lateral_size_drying,square_film,Water,50,4x4 cm2
+S02,lateral_size_drying,square_film,Water,50,2x2 cm2
+S03,lateral_size_drying,square_film,Water,50,1x1 cm2
+S04,lateral_size_drying,square_film,Water,100,4x4 cm2
+S05,lateral_size_drying,square_film,Water,100,2x2 cm2
+S06,lateral_size_drying,square_film,Water,100,1x1 cm2

@@ -1,0 +1,15 @@
+{
+  "poisson_ratio": 0.5,
+  "calibration_true_strain_start": 0.1,
+  "calibration_true_strain_end": 0.2,
+  "nominal_liquid_volume_uL": 500,
+  "nominal_initial_liquid_mass_g": {
+    "Ethanol": 0.39,
+    "IPA": 0.39,
+    "Water": 0.5,
+    "Glycerol": 0.63
+  },
+  "field_definitions": {
+    "blister_and_peeling.crosshead_speed_mm_min": "Crosshead speed specified by the test protocol (mm/min)."
+  }
+}

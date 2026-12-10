@@ -1,0 +1,112 @@
+{
+  "figure2": {
+    "time_series": [
+      {
+        "record_id": "P038",
+        "label": "3 h"
+      },
+      {
+        "record_id": "P050",
+        "label": "6 h"
+      },
+      {
+        "record_id": "P063",
+        "label": "9 h"
+      }
+    ],
+    "medium_series_150um_9h": [
+      {
+        "record_id": "P036",
+        "label": "Ethanol"
+      },
+      {
+        "record_id": "P070",
+        "label": "IPA"
+      },
+      {
+        "record_id": "P109",
+        "label": "Water"
+      },
+      {
+        "record_id": "P185",
+        "label": "AIR"
+      },
+      {
+        "record_id": "P144",
+        "label": "Glycerol"
+      }
+    ],
+    "thickness_series_ipa_6h": [
+      {
+        "record_id": "P051",
+        "label": "25 um"
+      },
+      {
+        "record_id": "P053",
+        "label": "50 um"
+      },
+      {
+        "record_id": "P057",
+        "label": "100 um"
+      },
+      {
+        "record_id": "P060",
+        "label": "150 um"
+      }
+    ]
+  },
+  "figure3": {
+    "representative_blister_id": "B075",
+    "representative_radius_sample": "ipa_100um_9h",
+    "scaling_group_ids": [
+      "B069",
+      "B073",
+      "B075",
+      "B080"
+    ],
+    "panel_c": {
+      "video_file": "data/radius/ipa_100um_9h.mp4",
+      "video_sha256": "96b0902d4d2e5889e781370a7e5a5b6fab2ee558b5e4fcb7d938f4884b5502ee",
+      "images": [
+        {
+          "image_file": "data/photographs/fig3_02.png",
+          "frame": 361,
+          "time_s": 12.033333333333333,
+          "image_sha256": "b1fe24d61d78845e60e709449275076e3dd83f1b258bdbfd6eed2ab4aa0f97ff"
+        },
+        {
+          "image_file": "data/photographs/fig3_04.png",
+          "frame": 1081,
+          "time_s": 36.03333333333333,
+          "image_sha256": "a40acadb798b0cf47294bcdbcefb0c723f9e7f86627d6fa1e688723b6cb095b1"
+        },
+        {
+          "image_file": "data/photographs/fig3_05.png",
+          "frame": 1621,
+          "time_s": 54.03333333333333,
+          "image_sha256": "14367ca7c07e5c8d61f84f9c56ff6a67fb142153df79215e372a81eed44dd707"
+        }
+      ]
+    }
+  },
+  "figure4": {
+    "panel_d": {
+      "video_file": "data/radius/glycerol_150um_9h.mp4",
+      "video_sha256": "ef24151abbd61ad2decb76770662f9368a32c11c9755329ffb38786babf5970f",
+      "images": [
+        {
+          "image_file": "data/photographs/fig4_10s.png",
+          "frame": 300,
+          "time_s": 10,
+          "image_sha256": "4df2ce69c97bcee6f85c260101787cb9da2bed966cdf3e5047d35237239e0094"
+        },
+        {
+          "image_file": "data/photographs/fig4_15s.png",
+          "frame": 450,
+          "time_s": 15,
+          "image_sha256": "cef4610c362b8af59052909d650ebc9528379228c34d756da50c26b76074f00a"
+        }
+      ]
+    }
+  }
+}
